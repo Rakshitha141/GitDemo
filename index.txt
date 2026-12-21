@@ -1,3 +1,4 @@
 Welcome to Git Demo
 This is my first Git project.
 Learning Git stash.
+Learning Git merge.
